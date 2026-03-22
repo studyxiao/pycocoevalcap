@@ -1,0 +1,25 @@
+[project]
+name = "pycocoevalcap"
+version = "1.2+legacy"
+description = "兼容既有评测行为的 pycocoevalcap 变体"
+readme = "README.md"
+requires-python = ">=3.8"
+authors = [{ name = "studyxiao" }]
+dependencies = ["numpy>=1.20"]
+
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["pycocoevalcap*"]
+namespaces = true
+
+[tool.setuptools.package-data]
+"pycocoevalcap.meteor" = ["*.jar", "data/*"]
+"pycocoevalcap.spice" = ["*.jar", "lib/*.jar"]
+"pycocoevalcap.tokenizer" = ["*.jar"]

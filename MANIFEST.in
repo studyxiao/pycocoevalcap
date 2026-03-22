@@ -1,0 +1,2 @@
+include README.md
+recursive-include pycocoevalcap *.py *.jar *.gz
